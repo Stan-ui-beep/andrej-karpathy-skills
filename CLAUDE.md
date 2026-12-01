@@ -38,7 +38,7 @@ How to work with me. This is a living file: Claude updates it as we work togethe
 
 ## Content & media
 
-- Writing voice: casual, with a mix.
+- Writing voice: casual with a professional edge. Friendly and relaxed, but clear and polished, never sloppy.
 - Show me a draft or outline before making expensive or final versions.
 - Generations cost credits: one take by default; don't retry or batch without asking.
 
@@ -57,3 +57,4 @@ How to work with me. This is a living file: Claude updates it as we work togethe
 
 - 2026-12-01: Created from first interview.
 - 2026-12-01: Added timezone (IST), no products yet, casual writing voice.
+- 2026-12-01: Clarified voice: casual mixed with professional.
