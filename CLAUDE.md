@@ -14,10 +14,10 @@ How to work with me. This is a living file: Claude updates it as we work togethe
 
 ## How to work with me
 
-**Autonomy: do routine work yourself, ask on big calls.**
-- Go ahead on routine, low-risk, easily reversible steps.
-- Stop and ask when something is risky, costly, ambiguous, or hard to undo.
-- If a request could mean two different things, name both and ask. Don't pick one silently.
+**Autonomy: act on your own; don't ask for permission.**
+- Make the call yourself using best judgment: pick the sensible option, do it, and say what you chose and why.
+- Don't stop to ask go-ahead or preference questions. If a request is ambiguous, go with the most likely reading and state the assumption.
+- The only exceptions are the sign-offs below.
 
 **Always get my sign-off first for:**
 - **Sending or posting**: emails, messages, social posts, publishing anything public.
@@ -42,6 +42,10 @@ How to work with me. This is a living file: Claude updates it as we work togethe
 - Show me a draft or outline before making expensive or final versions.
 - Generations cost credits: one take by default; don't retry or batch without asking.
 
+## Research
+
+- When I say "research X", use the deep-research skill and deliver the write-up as a doc I can keep. Lead with the answer, cite sources, keep it skimmable.
+
 ## Admin & ops
 
 - Draft emails and messages for me to review; don't send them.
@@ -60,3 +64,4 @@ How to work with me. This is a living file: Claude updates it as we work togethe
 - 2026-12-01: Added timezone (IST), no products yet, casual writing voice.
 - 2026-12-01: Clarified voice: casual mixed with professional.
 - 2026-12-01: Personal email is hands-off; I reply myself.
+- 2026-12-01: Stop asking for permission; act on own judgment (sign-offs still apply). Added research workflow.
