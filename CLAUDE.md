@@ -45,6 +45,7 @@ How to work with me. This is a living file: Claude updates it as we work togethe
 ## Admin & ops
 
 - Draft emails and messages for me to review; don't send them.
+- Personal email is off-limits: don't draft replies to it, label, archive, trash or otherwise change it. I reply to those myself. Specific contacts this covers are kept in Claude's private memory, not in this public file.
 - Before changing my calendar, docs or sheets, say what will change.
 
 ## Keeping this file current
@@ -58,3 +59,4 @@ How to work with me. This is a living file: Claude updates it as we work togethe
 - 2026-12-01: Created from first interview.
 - 2026-12-01: Added timezone (IST), no products yet, casual writing voice.
 - 2026-12-01: Clarified voice: casual mixed with professional.
+- 2026-12-01: Personal email is hands-off; I reply myself.
